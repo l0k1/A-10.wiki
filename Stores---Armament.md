@@ -1,0 +1,1 @@
+The A-10A has a fairly simple armament system, which is simplified for use in FlightGear, though this could change in the future.

@@ -53,8 +53,8 @@ In order to target the missiles, the missile needs to be selected and Master Arm
 
 The A-10's standard aiming systems for the gun will not accurately, if at all work in an Air to Air environment. To switch the aircraft systems into Air to Air mode, you need to use the AIM-9 Mode knob, on the armament panel. This knob has 3 settings, all of which are modelled in FlightGear.
 
-- OFF. This is the default position, and when in this position, the AIM-9 system is de-energised and no cooling is in operation. In the future, this will inhibit AIM-9s from being launched.
+- OFF. This is the default position, and when in this position, the AIM-9 system is de-energised and no cooling is possible. The missile's seeker is fixed powered off, and if the missile is released it will be dumb, and not track anything. There will also be no seeker tone.
 
 - COOL. This mode only serves a single purpose, which is to start the cooling of the AIM-9 seekers. 
 
-- SEL. This mode enables the AIM-9 system and allows arming of AIM-9 missiles. This also switches the HUD into Air to Air mode, providing different symbology when using the gun that is more useful and accurate in an Air to Air situation.
+- SEL. This mode enables the AIM-9 system and allows arming of AIM-9 missiles. This also switches the HUD into Air to Air mode, providing different symbology when using the gun that is more useful and accurate in an Air to Air situation. AIM-9's released in this mode will track, if the seeker was tracking a subject prior to launch. 

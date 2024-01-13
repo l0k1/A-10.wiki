@@ -1,6 +1,6 @@
 The A-10A has a fairly simple armament system, which is further simplified for use in FlightGear, though this could change in the future.
 
-# Avaliable Stores
+# Available Stores
 
   - AN-ALQ-131: ECM Pod. Inoperative. Stations 1 + 11
   
@@ -10,7 +10,7 @@ The A-10A has a fairly simple armament system, which is further simplified for u
                      
   - LAU-68: 7 unguided rockets per dispenser. Stations 2, 3, 4, 8, 9 + 10
   
-  - CBU-87: Cluster munition. All pylons except center
+  - CBU-87: Cluster munition. All pylons except center.
 
   - Mk-82: 500lb Bomb. All pylons except center, Triple rack on stations 3, 4, 8 + 9
   
@@ -47,13 +47,13 @@ There is a CCIP piper (Continuously Computed Impact Point) which shows when a we
 
 The A-10 in FlightGear has a simplified implementation of the AGM-65 missile. This is due to FlightGear's core lacking some features needed for a more realistic implementation using the TV monitor on the right of the cockpit. 
 
-In order to target the missiles, the missile needs to be selected and Master Arm has to be set to ARM. There will be a round marker which is located approximately in the center of the HUD. This marker is what the seeker can see. You can move this using the arrow keys on your keyboard, and it is limited to the boundary of the HUD. To lock up a target with the missile, you need to move the marker over the target, and then press `l` (Lowercase Lima). If there is a valid target at that location, the missile will start to track it. You can then fire as normal using the trigger, or `e` and the missile should track and hit unless you was outside of valid launch parameters. 
+In order to target the missiles, the missile needs to be selected, and Master Arm has to be set to ARM. There will be a round marker which is located approximately in the center of the HUD. This marker is what the seeker can see. You can move this using the arrow keys on your keyboard, and it is limited to the boundary of the HUD. To lock up a target with the missile, you need to move the marker over the target, and then press `l` (Lowercase Lima). If there is a valid target at that location, the missile will start to track it. You can then fire as normal using the trigger, or `e` and the missile should track and hit unless you were outside valid launch parameters. 
 
 ## Air to Air
 
-The A-10's standard aiming systems for the gun will not accurately, if at all work in an Air to Air environment. To switch the aircraft systems into Air to Air mode, you need to use the AIM-9 Mode knob, on the armament panel. This knob has 3 settings, all of which are modelled in FlightGear.
+The A-10's standard aiming systems for the gun will not accurately, if at all, work in an Air to Air environment. To switch the aircraft systems into Air to Air mode, you need to use the AIM-9 Mode knob, on the armament panel. This knob has 3 settings, all of which are modelled in FlightGear.
 
-- OFF. This is the default position, and when in this position, the AIM-9 system is de-energised and no cooling is possible. The missile's seeker is fixed powered off, and if the missile is released it will be dumb, and not track anything. There will also be no seeker tone.
+- OFF. This is the default position, and when in this position, the AIM-9 system is de-energized and no cooling is possible. The missile's seeker is fixed powered off, and if the missile is released it will be dumb, and not track anything. There will also be no seeker tone.
 
 - COOL. This mode only serves a single purpose, which is to start the cooling of the AIM-9 seekers. 
 
